@@ -23,6 +23,7 @@ class Horse1 implements Animal,Herbivorse,MakeSound{
 
 public class Interfaces {
     public static void main(String[] args) {
+
         Horse1 horse = new Horse1();
 
         horse.walk();

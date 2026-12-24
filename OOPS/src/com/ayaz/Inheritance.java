@@ -3,6 +3,8 @@ import java.util.*;
 import com.ayaz.Bank.*;
 
 class Shape{
+
+    String color;
     public void area(){
         System.out.println("Display area");
     }
@@ -39,6 +41,7 @@ public class Inheritance {
 
             Triangle t1 = new Triangle();
             t1.area(10, 15);
+            t1.color = "red";
 
             equilateraltriangle e1 = new equilateraltriangle();
             e1.area(10, 15);

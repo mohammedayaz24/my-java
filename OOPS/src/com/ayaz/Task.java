@@ -47,5 +47,9 @@ public class Task {
 
         rc1.area();
         rc1.perimeter();
+
+        Rectangle rc2 = new Rectangle();
+        rc2.length=20;
+        rc2.width=10;
     }
 }
